@@ -1,6 +1,10 @@
+<div align="center">
+
 # Salome’s Shops
 
 **ONDES SAZ · A bilingual storefront for Salome’s hand-drawn collection**
+
+</div>
 
 <p align="center">
   <img src="images/shirt-back-worn..jpeg" alt="The illustrated back of the ONDES SAZ T-shirt" width="46%">
@@ -11,7 +15,11 @@
 >
 > **Answer.** A static English and French storefront takes shoppers from original product photos to an itemized email draft. The browser manages the bag and estimates delivery. The shopper sends the request, then Salome confirms availability, payment, and fulfillment.
 
+<div align="center">
+
 [Follow an order](#from-collection-to-request) · [Run locally](#run-locally) · [Edit the shop](#edit-the-shop) · [Browser checks](#browser-checks)
+
+</div>
 
 ## From collection to request
 
